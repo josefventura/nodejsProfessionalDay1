@@ -1,0 +1,25 @@
+{
+  "name": "nodejsprofessionalday1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon --inspect app.js",
+    "start": "node app.js",
+    "debug": "node --inspect-brk app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/josefventura/nodejsProfessionalDay1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/josefventura/nodejsProfessionalDay1/issues"
+  },
+  "homepage": "https://github.com/josefventura/nodejsProfessionalDay1#readme",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
