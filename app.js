@@ -80,9 +80,6 @@ class ColaTareasPrioritarias {
     } finally {
       this.procesando = false;
       this.aplicarThrottling();
-      // Programar el siguiente procesamiento usando process.nextTick
-      // para darle prioridad sobre otros callbacks
-    //   process.nextTick(() => this.procesarSiguiente());
     }
   }
 
